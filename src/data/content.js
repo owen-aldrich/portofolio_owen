@@ -337,6 +337,7 @@ export const coreStack = [
       { name: 'Python',     icon: 'python.svg'     },
       { name: 'JavaScript', icon: 'javascript.svg' },
       { name: 'C',          icon: 'c-lang.svg'     },
+      { name: 'Java',       icon: 'java.svg'       },
     ],
   },
   {
@@ -356,6 +357,7 @@ export const coreStack = [
       { name: 'CSS3',    icon: 'css3.svg'     },
       { name: 'JavaScript', icon: 'javascript.svg' },
       { name: 'React',   icon: 'react.svg'    },
+      { name: 'Tailwind CSS', icon: 'tailwind.svg' },
     ],
   },
   {
