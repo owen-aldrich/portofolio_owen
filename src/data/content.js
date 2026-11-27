@@ -233,6 +233,30 @@ export const projects = [
     githubUrl: 'https://github.com/owen-aldrich/Tutor-In',
     liveUrl:   null,
   },
+  {
+    slug:        'jastiphub',
+    title:       'JastipHub — Travel Shopping Platform',
+    description: 'Full-stack platform connecting shoppers with travelers offering personal shopping services, featuring trip discovery, trip management, saved trips, WhatsApp contact, and reviews with photos.',
+    category:    '// FULL-STACK WEB',
+    coverImage:  '/public/images/projects/jastiphub/cover.jpg',
+    detailImage: '/public/images/projects/jastiphub/detail.png',
+    year:        '2026',
+    techStack:   ['React', 'Tailwind CSS', 'Node.js', 'Express', 'TiDB / MySQL', 'Cloudinary'],
+    features: [
+      { title: 'Trip discovery', description: 'Find trips by destination, store, or jastiper, with country and date filters.' },
+      { title: 'Trip management', description: 'Create and publish trips with travel dates, planned stores, and service fees.' },
+      { title: 'Account access', description: 'Register, sign in, and reset passwords using a recovery code.' },
+      { title: 'Saved trips and contact', description: 'Bookmark trips and contact jastipers via WhatsApp, with recorded contact history.' },
+      { title: 'Photo reviews', description: 'Eligible users can rate completed trips and attach up to three photos.' },
+    ],
+    outcomes: [
+      { title: 'Full-stack platform', description: 'Connected a React interface to an Express API, TiDB/MySQL database, and Cloudinary storage.' },
+      { title: 'Clear trip information', description: 'Combined schedules, stores, and fees to help shoppers plan before contacting jastipers.' },
+      { title: 'Contact-based feedback', description: 'Restricted reviews to past contacts after trip completion and prevented self-reviews.' },
+    ],
+    githubUrl: 'https://github.com/malvinraditya2007/JastipHub',
+    liveUrl:   null,
+  },
 ];
 
 // ── CERTIFICATES ─────────────────────────────────────────────
@@ -331,6 +355,7 @@ export const coreStack = [
       { name: 'HTML5',   icon: 'html5.svg'    },
       { name: 'CSS3',    icon: 'css3.svg'     },
       { name: 'JavaScript', icon: 'javascript.svg' },
+      { name: 'React',   icon: 'react.svg'    },
     ],
   },
   {
@@ -384,7 +409,7 @@ export const capabilities = [
   },
   {
     number:      '06',
-    title:       ['SOFTWARE', 'DEVELOPER'],
+    title:       ['SOFTWARE', 'DEVELOPMENT'],
     description: 'Building responsive web applications, clean user interfaces, and reliable APIs from frontend to backend.',
   },
 ];
