@@ -11,7 +11,7 @@ export const personal = {
   fullName:    'Owen Aldrich Setiawan',  // shown in footer and About
   name:        'Owen',                   // navbar logo (first word)
   heroName:    'Owen Aldrich S',         // exact Figma node 2:11 string
-  tagline:     'Exploring AI and software development through practical projects.',
+  tagline:     'Building practical software and turning data into useful insights.',
 
   // ── Hero buttons  ─────────────────────────────────────────
   heroBtns: [
@@ -29,14 +29,14 @@ export const personal = {
 
   // ── About bio (two paragraphs) ────────────────────────────
   bio: [
-    "I'm Owen Aldrich Setiawan, a Computer Science student with a strong interest in Artificial Intelligence and Software Development. I enjoy learning how intelligent systems work and applying that knowledge by building practical projects with machine learning and modern software technologies.",
-    "I'm particularly interested in Machine Learning, Computer Vision, Natural Language Processing, and Full-Stack Development. I also value teamwork, communication, and continuous learning. I'm always open to exploring new technologies, improving my skills, and gaining experience through new projects and challenges.",
+    "I'm Owen Aldrich Setiawan, a Computer Science student with experience building web applications, developing REST APIs, and designing databases through team projects. I enjoy turning requirements into working features and collaborating with teammates to connect different parts of an application.",
+    "I'm also interested in data processing and analysis, with experience cleaning and organizing datasets to prepare them for further analysis. I'm open to opportunities in software development and data roles where I can contribute to practical projects, learn from others, and continue developing my skills.",
   ],
 
   // ── About right-column info bar ───────────────────────────
   location: 'Indonesia',
   status:   'Open to opportunities',
-  focus:    'AI + Software Development',
+  focus:    'Software + Data',
 
   // ── About photo ───────────────────────────────────────────
   // Path:  public/images/profile/about.jpg  (1:1, ~720×720 px)
@@ -44,10 +44,10 @@ export const personal = {
 
   // ── Focus chips under About bio ───────────────────────────
   focusChips: [
-    'Machine Learning',
-    'Computer Vision',
-    'Natural Language Processing',
     'Software Development',
+    'Full-Stack Development',
+    'Data Analysis',
+    'Machine Learning',
   ],
 
   // ── Contact section ───────────────────────────────────────
