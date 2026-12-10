@@ -124,7 +124,7 @@ export const projects = [
     coverImage:  '/public/images/projects/smart-demand/cover.jpg',
     detailImage: '/public/images/projects/smart-demand/detail.jpg',
     year:        '2025',
-    techStack:   ['Python', 'Scikit-Learn', 'FastAPI', 'HTML', 'CSS', 'Vanilla JavaScript'],
+    techStack:   ['Python', 'FastAPI', 'HTML', 'CSS', 'JavaScript'],
     features: [
       { title: 'Random Forest model',           description: 'Trained on the Olist Brazilian e-commerce dataset to predict monthly sales volume per product category.' },
       { title: 'Category-level target',         description: 'Target aggregated per category per month, which reduces noise compared with product-level sales.' },
@@ -146,7 +146,7 @@ export const projects = [
     coverImage:  '/public/images/projects/toxicheck/cover.jpg',
     detailImage: '/public/images/projects/toxicheck/detail.jpg',
     year:        '2025',
-    techStack:   ['Python', 'Scikit-Learn', 'Gradio', 'NLTK', 'PySastrawi'],
+    techStack:   ['Python', 'Gradio'],
     features: [
       { title: 'Four-model ensemble',          description: 'Naive Bayes, K-NN, Logistic Regression, and linear SVM with majority voting; SVM resolves 2–2 ties.' },
       { title: 'Indonesian NLP preprocessing', description: 'Slang normalization using Kamus Alay, NLTK stopword removal, and PySastrawi stemming.' },
@@ -169,7 +169,7 @@ export const projects = [
     coverImage:  '/public/images/projects/school-uniform-detection/cover.jpg',
     detailImage: '/public/images/projects/school-uniform-detection/detail.png',
     year:        '2025',
-    techStack:   ['Python', 'OpenCV', 'Scikit-Learn', 'Scikit-Image', 'NumPy'],
+    techStack:   ['Python'],
     features: [
       { title: 'Real-time webcam detection',      description: 'Detects four uniform attributes — tie, school badge, hat, and belt — live from a webcam feed with a compliance checklist overlay.' },
       { title: 'HOG feature extraction',          description: 'Each 96×96 crop is processed with CLAHE lighting normalization before being converted to a HOG feature vector for robust shape representation.' },
