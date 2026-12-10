@@ -144,7 +144,7 @@ export const projects = [
     description: 'Web app that classifies Indonesian text into Hate Speech, Abusive, or Neutral using four ML models (Naive Bayes, K-NN, Logistic Regression, and SVM) with majority voting and a Gradio interface.',
     category:    '// NLP / MACHINE LEARNING',
     coverImage:  '/public/images/projects/toxicheck/cover.jpg',
-    detailImage: '/public/images/projects/toxicheck/detail.jpg',
+    detailImage: '/public/images/projects/toxicheck/detail.png',
     year:        '2025',
     techStack:   ['Python', 'Gradio'],
     features: [
